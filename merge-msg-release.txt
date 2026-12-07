@@ -1,0 +1,11 @@
+Codexarix Code: merge the release pass
+
+Links and licence point at Codexarix, the Extensions view uses Open VSX
+(with its list of malicious extensions; signatures not verified, as in
+VSCodium), the Microsoft voice service is removed, telemetry stays off,
+the installer is published as Codexarix, and Codexarix AI checks GitHub
+Releases once a day and sets up Ollama and its models on first run.
+A2A passed: build, review (three rounds), challenge (real Open VSX
+installs with the built app).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

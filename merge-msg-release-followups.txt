@@ -1,0 +1,10 @@
+Codexarix Code: merge the release follow-ups
+
+The installer names Codexarix Code in every language, a clock that was
+ahead no longer silences the update check or first-run set-up, a model
+download's last line is read without its newline, progress stays within
+0-100%, and the signature setting says what turning it on does.
+A2A passed: build, review (no findings), challenge (installer unpacked
+and read, Open VSX install with the built app).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

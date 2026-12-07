@@ -1,0 +1,5 @@
+A2A for attach-entities: b010c1672b9..bb52babd4b3, merged to main as 2267745fed2 (origin/main unchanged at b010c1672b9).
+Build: PASS on bb52babd4b3 - tsc, esbuild.mts clean; attachments 69/69 (R:/PersonalProject/codexarix-tests/attachments); regression 20/20, 12/12, 29/29, 549/549. tsc + esbuild clean on main after the merge.
+Review: ecfd7bf7610 - 1 nit (entities over 64 chars at a chunk start), fixed in bb52babd4b3; bb52babd4b3 - 0 findings.
+Challenge: PASS on ecfd7bf7610 and bb52babd4b3 - C20 confirmed fixed; sweeps vs b60 (1,749 cases) and property test (225 docs) show 0 differences at bb52babd4b3; back-off and 1M ';' scan linear; earlier hostile inputs hold.
+Accepted nit: entities longer than 1,000,000 characters stay literal (no real writer produces them).

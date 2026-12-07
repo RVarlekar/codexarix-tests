@@ -1,0 +1,16 @@
+Codexarix AI: the text limit counts what is kept, and huge runs are cut first
+
+What the fourth attachments challenge left as minors (C16, C17):
+
+- The 2,000,000-character limit for Word counts what is kept: a cell's
+  trimmed spaces, the separator dropped at a row's end and a line's
+  trailing blanks are taken back off. A table of short cells was
+  counted up to three times its size, so a document under the limit
+  could be cut (with the note, but too early).
+- Once text is left at the limit nothing later is kept, so what is
+  read is one unbroken start of the document.
+- A text run is cut to the room left before its entities are replaced:
+  one 60 MB run of entities took about 3 s and 1.7 GB, now 0.2 s and
+  60 MB. The same for slides, shared strings and inline strings.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

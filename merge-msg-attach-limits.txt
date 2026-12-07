@@ -1,0 +1,8 @@
+Codexarix AI: merge attach-limits
+
+The text limit for attached documents counts what is kept, huge text
+runs are decoded in chunks up to the limit and never cut mid-entity,
+and Excel cells keep their full text when written with entities.
+A2A passed (challenge round 2 after a FAIL on C18).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

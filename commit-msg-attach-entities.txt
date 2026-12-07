@@ -1,0 +1,11 @@
+Codexarix AI: an entity with leading zeros is never split
+
+What the attach-limits challenge left as a minor (C20): a chunk of XML
+text ended before an entity only when its "&" was within 10
+characters, but a numeric entity may have any count of leading zeros
+("&#x0001F600;"). Now a chunk ends before any "&" whose text to the
+end could still be the start of an entity, so a long one is decoded
+whole: a run of 60,000 entities of 996 characters gives 60,000
+characters, not 93,017 with fragments of raw markup.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

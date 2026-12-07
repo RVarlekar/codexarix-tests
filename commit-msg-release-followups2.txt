@@ -1,0 +1,8 @@
+Codexarix Code: every installer language names Codexarix Code
+
+What the review of the release follow-ups found (nits): the update
+message in the 12 other installer languages still said Visual Studio
+Code; and a download stream that stops in the middle of a line is said
+as stopping before the model finished, not as a JSON error.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

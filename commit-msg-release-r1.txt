@@ -1,0 +1,25 @@
+Codexarix Code: fix what the release-pass review found
+
+- Open VSX: extension signatures are not verified by default (as in
+  VSCodium) and the gallery is said to sign every extension only when
+  it is Microsoft's marketplace; without this every install from Open
+  VSX failed (vsce-sign is not shipped). Open VSX's list of malicious
+  and deprecated extensions is used (controlUrl).
+- releaseNotesUrl is removed: it turned on VS Code's release notes,
+  fetched from code.visualstudio.com.
+- The installer is published by Codexarix with links to its GitHub
+  repository, and named CodexarixCodeUserSetup-<arch>-<version>.exe
+  (CodexarixCodeSetup-... for the system installer).
+- First run installs a model through Ollama's API with progress shown
+  (a terminal did not know the ollama command right after Ollama was
+  installed, and opened on the remote host in a remote window). It also
+  offers the inline suggestion model, or turning suggestions off, and
+  refreshes the status once a download has finished.
+- A failed update check no longer counts as the day's check: it is
+  tried again after an hour.
+- The README's build steps add the inno-updater step and use npm run
+  gulp; it says where the app and installer land, the tag rule, and
+  words the privacy notes precisely. ThirdPartyNotices lists
+  playwright-core (with its NOTICE) and pdf.js.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

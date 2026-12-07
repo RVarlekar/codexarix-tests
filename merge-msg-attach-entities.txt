@@ -1,0 +1,8 @@
+Codexarix AI: merge attach-entities
+
+Character codes in attached documents are never split where the text
+is decoded in chunks or cut at the limit, however long they are (a
+code may have leading zeros), so no raw fragments reach the model.
+A2A passed: build, review (no findings) and challenge on bb52babd4b3.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

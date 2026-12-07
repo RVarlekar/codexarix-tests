@@ -1,0 +1,6 @@
+Codexarix AI: a few minutes' slack in the update check's timing
+
+The hourly timer starts before the first check is noted, so a check
+after a failure came two hours later and the daily one every 25 hours.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

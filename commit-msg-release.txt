@@ -1,0 +1,24 @@
+Codexarix Code: release pass - links, Open VSX, update check, first-run set-up
+
+- The licence, server licence and "report an issue" links point at
+  RVarlekar/codexarix-code, not microsoft/vscode; the release notes and
+  download links point at its GitHub Releases.
+- The Extensions view uses Open VSX (open-vsx.org); a fork cannot use
+  the Microsoft marketplace.
+- The voice service address, which pointed at a Microsoft endpoint, is
+  removed. Telemetry stays off: no telemetry service is configured, so
+  a built Codexarix Code sends none.
+- Once a day Codexarix AI asks GitHub Releases for the latest
+  Codexarix Code and says when it is newer, with a Download link that
+  opens its GitHub page (nothing is installed by itself). It can be
+  skipped for a version or turned off (codexarix.ai.checkForUpdates);
+  it does not run when the editor's update.mode is "none" or in the
+  browser. "Codexarix: Check for Updates" checks now.
+- First run: until Ollama runs and has a chat model, Codexarix AI says
+  so at start-up (at most once a day) and offers to download Ollama, or
+  to install a starter model in a terminal the user can watch.
+  "Codexarix AI: Set Up Ollama and a Model" runs it at any time.
+- LICENSE.txt keeps Microsoft's copyright and adds Codexarix's; the
+  README describes Codexarix Code, its privacy and how to build it.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

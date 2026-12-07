@@ -1,0 +1,14 @@
+Codexarix Code: signatures not verified in the install process either
+
+What the release-pass re-review found:
+
+- Extensions are installed by the shared process, which does not load
+  the workbench's default for extensions.verifySignature, and fell back
+  to verifying: a signed Open VSX extension failed to install (vsce-sign
+  is not shipped). Its fallback is now off too, as the setting's default.
+- The update check runs every hour (each time only if due), so a check
+  that failed is tried again an hour later, as said.
+- Downloading a model, the progress bar adds up Ollama's layers instead
+  of showing full after the first one.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

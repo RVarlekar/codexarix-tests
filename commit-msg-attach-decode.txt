@@ -1,0 +1,16 @@
+Codexarix AI: cut XML text by what it decodes to, never mid-entity
+
+What the attach-limits challenge and review found (C18, C19):
+
+- Text is decoded in chunks of about the room left, each ending before
+  an entity it would split, so the limit counts decoded characters: an
+  Excel cell of 20,000 characters written as "&lt;td&gt;…" (35,000 in
+  the file) is read whole again, not cut short with a half entity.
+- Once some of a cell's value is left, its later rich-text runs are
+  not added after the gap.
+- The same for Word and slides: 1.5M characters written with entities
+  are read whole, and a cut keeps 2,000,000 decoded characters.
+- A document whose kept start is only blanks says so, not "has no
+  text in it".
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

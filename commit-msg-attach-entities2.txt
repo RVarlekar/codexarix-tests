@@ -1,0 +1,9 @@
+Codexarix AI: a very long entity at a chunk's start is read to its end
+
+What the review of the previous commit found (a nit): a chunk that
+starts on an entity longer than the smallest chunk (64 characters,
+near the limit) decoded its start as text. Such a chunk is now read
+to the entity's ";" when that ends a whole entity, looked for within
+1,000,000 characters.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -1,0 +1,4 @@
+A2A for release-followups: 199a5aa7560..c0c39da4701 (3cd6687da36, c0c39da4701), merged to main.
+Build: PASS on c0c39da4701 - tsc, esbuild; release 20/20, attachments 69/69, regression 20/12/29/549; product build min/updater/setup clean; app commit c0c39da4701; installer version resource Codexarix; --version ok.
+Review: 3cd6687da36 - 2 nits (other installer languages, cut-off last line), fixed in c0c39da4701; c0c39da4701 - 0 findings.
+Challenge: PASS - C1-C5 fixed, installer setup header decompressed: every language says Codexarix Code, no Visual Studio; Open VSX install with the built CLI; C6/C7 nits (null line, NaN stored time) accepted.

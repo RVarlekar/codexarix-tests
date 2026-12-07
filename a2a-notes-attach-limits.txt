@@ -1,0 +1,5 @@
+A2A for attach-limits: f1f0deca81c..3d43228df12, merged to main as b010c1672b9 (origin/main unchanged at f1f0deca81c).
+Build: PASS on 3d43228df12 - tsc, esbuild.mts clean; attachments 67/67 (harness now at R:/PersonalProject/codexarix-tests/attachments); regression 20/20, 12/12, 29/29, 549/549. tsc + esbuild clean on main after the merge.
+Review: round 1 on c1e84d0810f - R1 minor, R2 nit (raw-vs-decoded cut); round 2 on 3d43228df12 - 0 blocker, 0 major, 0 minor, 1 nit (entities longer than 10 chars).
+Challenge: round 1 FAIL (C18 major: Excel cells cut by raw length, C19 minor) on c1e84d0810f; round 2 PASS on 3d43228df12 - C16, C18, C19 confirmed fixed, randomized property test vs b60 (180 docs) and boundary sweeps match; every earlier hostile input holds.
+Follow-up, optional: C20 minor - hand-made entities longer than 10 characters (leading zeros) can be split at a chunk end and leave literal fragments; Office never writes them.

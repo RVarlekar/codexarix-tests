@@ -1,0 +1,16 @@
+Codexarix Code: what the release-pass challenge left as minors
+
+- C1: the user installer's administrator warning and its update
+  message name Codexarix Code, not VS Code and code.visualstudio.com.
+- C2: a stored time in the future (a clock that was ahead, then
+  corrected) counts as due, so it no longer silences the update check
+  or the first-run set-up.
+- C3: a model download's last line is read even without its newline.
+- C4: download progress trusts only whole, finite numbers from the
+  server; each layer counts at most its total and the bar stays within
+  0-100%.
+- C5: extensions.verifySignature says that Codexarix Code does not
+  include the signature verifier, so turning it on blocks signed
+  extensions.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
